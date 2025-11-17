@@ -1,0 +1,23 @@
+{
+  "name": "tarohida/tfa-message-ja",
+  "type": "drupal-module",
+  "description": "TFAモジュールのエラーメッセージを日本語に対応（時間表記の自動変換）",
+  "keywords": ["drupal", "tfa", "two-factor-authentication", "japanese", "i18n", "localization"],
+  "homepage": "https://github.com/tarohida/tfa-message-ja",
+  "license": "MIT",
+  "authors": [
+    {
+      "name": "tarohida",
+      "homepage": "https://github.com/tarohida"
+    }
+  ],
+  "support": {
+    "issues": "https://github.com/tarohida/tfa-message-ja/issues",
+    "source": "https://github.com/tarohida/tfa-message-ja"
+  },
+  "require": {
+    "php": ">=8.1",
+    "drupal/core": "^10 || ^11",
+    "drupal/tfa": "^1.0"
+  }
+}

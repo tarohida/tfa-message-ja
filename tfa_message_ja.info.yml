@@ -1,0 +1,7 @@
+name: 'TFA Message Japanese'
+type: module
+description: 'TFAモジュールのエラーメッセージを日本語に対応させます（時間表記の自動変換）'
+package: Security
+core_version_requirement: ^10 || ^11
+dependencies:
+  - tfa:tfa
